@@ -1,0 +1,1 @@
+# Monitoring functionality has been removed

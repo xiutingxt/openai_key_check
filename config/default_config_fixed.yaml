@@ -1,0 +1,80 @@
+# 默认配置文件
+# 复制此文件并根据需要修改配置
+# 也可以通过环境变量配置：
+# OPENAI_API_KEY, OPENAI_BASE_URL, API_TIMEOUT 等
+
+api:
+  # API密钥列表，支持多个密钥轮换
+  api_keys:
+    - "${OPENAI_API_KEY:sk-your-api-key-here}"  # 支持环境变量
+  # API基础URL列表，支持多个端点
+  base_urls:
+    - "${OPENAI_BASE_URL:https://api.openai.com/v1}"
+  timeout: 30
+  max_retries: 3
+  concurrent_limit: 5
+
+test:
+  # 默认测试模型列表
+  default_models:
+    - "gpt-3.5-turbo"  # 从最常用的模型开始
+    - "gpt-4o"
+    - "gpt-4o-mini"
+    - "gpt-4"
+    # - "o1"  # O系列模型可能需要特殊配置
+    # - "o3-mini"
+  
+  # 测试提示词
+  test_prompts:
+    identity: "你是谁？"
+    simple: "请简单介绍一下人工智能"
+    complex: "请详细解释量子纠缠的原理及其在量子计算中的应用"
+    creative: "请写一首关于春天的现代诗"
+    coding: "请用Python实现一个快速排序算法"
+    reasoning: "如果所有的猫都怕水，而小明家的宠物不怕水，那么小明家的宠物是什么？"
+  
+  # 质量测试问题
+  quality_test_questions:
+    - "请解释什么是机器学习"
+    - "如何实现一个二叉树遍历"
+    - "描述一下HTTP协议的工作原理"
+    - "什么是面向对象编程？举例说明"
+
+performance:
+  # 性能测试配置
+  speed_test_rounds: 3  # 减少默认轮数以节省成本
+  concurrency_test_requests: 5
+  response_time_threshold: 5.0
+  long_context_tokens: 4000  # 减少默认token数
+
+output:
+  # 输出配置
+  results_dir: "./results"
+  log_level: "INFO"
+  save_detailed_logs: true
+  export_formats:
+    - "json"
+    # - "csv"  # CSV导出可选
+
+cache:
+  # 缓存配置
+  memory_max_size: 1000      # 内存缓存最大条目数
+  default_ttl: 3600         # 默认缓存时间(秒)
+  cleanup_interval: 300     # 清理间隔(秒)
+  enable_db_cache: true     # 启用数据库缓存
+
+
+
+concurrency:
+  # 并发配置
+  max_workers: 20           # 最大工作线程数
+  default_timeout: 300      # 默认超时时间(秒)
+  task_queue_size: 100      # 任务队列大小
+
+web:
+  # Web界面配置
+  host: "127.0.0.1"
+  port: 8000
+  debug: false
+  static_files: true
+  enable_cors: true

@@ -1,0 +1,13 @@
+2025-12-11 10:21:50,010 - root - INFO - 日志系统已配置，级别: INFO
+2025-12-11 10:21:50,011 - root - INFO - 日志文件: results\logs\app.log
+2025-12-11 10:22:27,393 - root - INFO - 日志系统已配置，级别: INFO
+2025-12-11 10:22:27,393 - root - INFO - 日志文件: results\logs\app.log
+2025-12-11 10:22:59,555 - root - INFO - 日志系统已配置，级别: INFO
+2025-12-11 10:22:59,556 - root - INFO - 日志文件: results\logs\app.log
+2025-12-11 10:23:30,514 - root - INFO - 日志系统已配置，级别: INFO
+2025-12-11 10:23:30,514 - root - INFO - 日志文件: results\logs\app.log
+2025-12-11 10:24:13,793 - root - INFO - 日志系统已配置，级别: INFO
+2025-12-11 10:24:13,793 - root - INFO - 日志文件: results\logs\app.log
+2025-12-11 10:25:30,122 - root - INFO - 日志系统已配置，级别: INFO
+2025-12-11 10:25:30,123 - root - INFO - 日志文件: results\logs\app.log
+2025-12-11 10:25:37,041 - factories.client_factory - INFO - 成功创建客户端: https://api.openai.com/v1

@@ -1,0 +1,58 @@
+api:
+  api_key: ''
+  api_keys:
+  - your-api-key-here
+  base_url: https://aiproxy.lmzgc.cn:8080/v1
+  base_urls:
+  - https://api.openai.com/v1
+  concurrent_limit: 5
+  max_retries: 3
+  retry_count: 2
+  timeout: 30
+cache:
+  cleanup_interval: 300
+  default_ttl: 3600
+  enable_db_cache: true
+  memory_max_size: 1000
+concurrency:
+  default_timeout: 300
+  max_workers: 20
+  task_queue_size: 100
+output:
+  export_formats:
+  - json
+  - csv
+  log_level: INFO
+  results_dir: ./results
+  save_detailed_logs: true
+performance:
+  concurrency_test_requests: 10
+  long_context_tokens: 8000
+  response_time_threshold: 5.0
+  speed_test_rounds: 5
+test:
+  default_models:
+  - gpt-4
+  - gpt-3.5-turbo
+  - gpt-4o
+  - gpt-4o-mini
+  - o1
+  - o3-mini
+  quality_test_questions:
+  - 请解释什么是机器学习
+  - 如何实现一个二叉树遍历
+  - 描述一下HTTP协议的工作原理
+  - 什么是面向对象编程？举例说明
+  test_prompts:
+    coding: 请用Python实现一个快速排序算法
+    complex: 请详细解释量子纠缠的原理及其在量子计算中的应用
+    creative: 请写一首关于春天的现代诗
+    identity: 你是谁？
+    reasoning: 如果所有的猫都怕水，而小明家的宠物不怕水，那么小明家的宠物是什么？
+    simple: 请简单介绍一下人工智能
+web:
+  debug: false
+  enable_cors: true
+  host: 127.0.0.1
+  port: 8000
+  static_files: true
